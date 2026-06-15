@@ -24,25 +24,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		7AC000E42ED362E1002CA9C4 /* BetterScreenshot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BetterScreenshot.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		7AC000F12ED362E2002CA9C4 /* BetterScreenshotTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BetterScreenshotTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		7AC000FB2ED362E2002CA9C4 /* BetterScreenshotUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BetterScreenshotUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7AC000E42ED362E1002CA9C4 /* BetterScreenshot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = BetterScreenshot.app; path = /Users/matisseburgman/Documents/Projecten/Swift/BetterScreenshot/build/Debug/BetterScreenshot.app; sourceTree = "<absolute>"; };
+		7AC000F12ED362E2002CA9C4 /* BetterScreenshotTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = BetterScreenshotTests.xctest; path = /Users/matisseburgman/Documents/Projecten/Swift/BetterScreenshot/build/Debug/BetterScreenshot.app/Contents/PlugIns/BetterScreenshotTests.xctest; sourceTree = "<absolute>"; };
+		7AC000FB2ED362E2002CA9C4 /* BetterScreenshotUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = BetterScreenshotUITests.xctest; path = "/Users/matisseburgman/Documents/Projecten/Swift/BetterScreenshot/build/Debug/BetterScreenshotUITests-Runner.app/Contents/PlugIns/BetterScreenshotUITests.xctest"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		7AC000E62ED362E1002CA9C4 /* BetterScreenshot */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = BetterScreenshot;
-			sourceTree = "<group>";
-		};
-		7AC000F42ED362E2002CA9C4 /* BetterScreenshotTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = BetterScreenshotTests;
-			sourceTree = "<group>";
-		};
-		7AC000FE2ED362E2002CA9C4 /* BetterScreenshotUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = BetterScreenshotUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -76,20 +66,7 @@
 			isa = PBXGroup;
 			children = (
 				7AC000E62ED362E1002CA9C4 /* BetterScreenshot */,
-				7AC000F42ED362E2002CA9C4 /* BetterScreenshotTests */,
-				7AC000FE2ED362E2002CA9C4 /* BetterScreenshotUITests */,
-				7AC000E52ED362E1002CA9C4 /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		7AC000E52ED362E1002CA9C4 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				7AC000E42ED362E1002CA9C4 /* BetterScreenshot.app */,
-				7AC000F12ED362E2002CA9C4 /* BetterScreenshotTests.xctest */,
-				7AC000FB2ED362E2002CA9C4 /* BetterScreenshotUITests.xctest */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -130,9 +107,6 @@
 			dependencies = (
 				7AC000F32ED362E2002CA9C4 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				7AC000F42ED362E2002CA9C4 /* BetterScreenshotTests */,
-			);
 			name = BetterScreenshotTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +126,6 @@
 			);
 			dependencies = (
 				7AC000FD2ED362E2002CA9C4 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				7AC000FE2ED362E2002CA9C4 /* BetterScreenshotUITests */,
 			);
 			name = BetterScreenshotUITests;
 			packageProductDependencies = (
@@ -196,7 +167,7 @@
 			mainGroup = 7AC000DB2ED362E1002CA9C4;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 7AC000E52ED362E1002CA9C4 /* Products */;
+			productRefGroup = 7AC000DB2ED362E1002CA9C4;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -398,10 +369,9 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = LHM5U37VV5;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -430,10 +400,9 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = LHM5U37VV5;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (

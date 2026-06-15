@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct BetterScreenshotApp: App {
+    @StateObject private var screenshotMonitor = ScreenshotMonitor()
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(screenshotMonitor)
         }
     }
 }
